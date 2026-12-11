@@ -155,3 +155,16 @@ footer {
 .content .contact h2 { font-size: 1.1rem; margin-bottom: .4em; }
 .content .contact h2 i { width: 1.2em; color: var(--accent); }
 .content address { font-style: normal; line-height: 1.6; }
+
+/* Home: 세로 프로필 사진을 크게 */
+.page--home { grid-template-columns: 280px 1fr; }
+.author__avatar--portrait img {
+  width: 100%; max-width: 280px; height: auto;
+  aspect-ratio: 2 / 3; object-fit: cover;
+  border-radius: 8px; border: none; padding: 0;
+}
+@media (max-width: 800px) {
+  .page--home { grid-template-columns: 1fr; }
+  .page--home .sidebar { flex-direction: column; align-items: flex-start; }
+  .author__avatar--portrait img { width: 220px; height: auto; }
+}
